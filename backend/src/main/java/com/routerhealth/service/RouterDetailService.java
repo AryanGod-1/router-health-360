@@ -1,13 +1,14 @@
 package com.routerhealth.service;
 
+import java.util.List;
+import java.util.Optional;
+
+import org.springframework.stereotype.Service;
+
 import com.routerhealth.model.Complaint;
 import com.routerhealth.model.Metric;
 import com.routerhealth.model.Router;
 import com.routerhealth.model.RouterDetailResponse;
-import org.springframework.stereotype.Service;
-
-import java.util.List;
-import java.util.Optional;
 
 @Service
 public class RouterDetailService {
