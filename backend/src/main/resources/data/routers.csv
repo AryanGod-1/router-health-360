@@ -1,0 +1,61 @@
+router_id,model,firmware_version,building,room,user_type,issue_date
+R-1001,Cisco Catalyst 9000,v2.1.0,Science Block,Room-101,Faculty,2023-02-15
+R-1002,TP-Link Archer AX6000,v2.1.1-legacy,Engineering Wing,Room-102,Staff,2023-03-15
+R-1003,Ubiquiti Unifi 6,v3.0.0-beta,Library,Room-103,Guest,2023-04-15
+R-1004,NetGear Pro 5000,v1.8.9,Hostel A,Room-104,Student,2023-05-15
+R-1005,Cisco Catalyst 9000,v1.0.4,Hostel B,Room-105,Faculty,2023-06-15
+R-1006,TP-Link Archer AX6000,v2.1.0,Admin Building,Room-106,Staff,2023-07-15
+R-1007,Ubiquiti Unifi 6,v2.1.1-legacy,Science Block,Room-107,Guest,2023-08-15
+R-1008,NetGear Pro 5000,v3.0.0-beta,Engineering Wing,Room-108,Student,2023-09-15
+R-1009,Cisco Catalyst 9000,v1.8.9,Library,Room-109,Faculty,2023-01-15
+R-1010,TP-Link Archer AX6000,v1.0.4,Hostel A,Room-110,Staff,2023-02-15
+R-1011,Ubiquiti Unifi 6,v2.1.0,Hostel B,Room-111,Guest,2023-03-15
+R-1012,NetGear Pro 5000,v2.1.1-legacy,Admin Building,Room-112,Student,2023-04-15
+R-1013,Cisco Catalyst 9000,v3.0.0-beta,Science Block,Room-113,Faculty,2023-05-15
+R-1014,TP-Link Archer AX6000,v1.8.9,Engineering Wing,Room-114,Staff,2023-06-15
+R-1015,Ubiquiti Unifi 6,v1.0.4,Library,Room-115,Guest,2023-07-15
+R-1016,NetGear Pro 5000,v2.1.0,Hostel A,Room-116,Student,2023-08-15
+R-1017,Cisco Catalyst 9000,v2.1.1-legacy,Hostel B,Room-117,Faculty,2023-09-15
+R-1018,TP-Link Archer AX6000,v3.0.0-beta,Admin Building,Room-118,Staff,2023-01-15
+R-1019,Ubiquiti Unifi 6,v1.8.9,Science Block,Room-119,Guest,2023-02-15
+R-1020,NetGear Pro 5000,v1.0.4,Engineering Wing,Room-100,Student,2023-03-15
+R-1021,Cisco Catalyst 9000,v2.1.0,Library,Room-101,Faculty,2023-04-15
+R-1022,TP-Link Archer AX6000,v2.1.1-legacy,Hostel A,Room-102,Staff,2023-05-15
+R-1023,Ubiquiti Unifi 6,v3.0.0-beta,Hostel B,Room-103,Guest,2023-06-15
+R-1024,NetGear Pro 5000,v1.8.9,Admin Building,Room-104,Student,2023-07-15
+R-1025,Cisco Catalyst 9000,v1.0.4,Science Block,Room-105,Faculty,2023-08-15
+R-1026,TP-Link Archer AX6000,v2.1.0,Engineering Wing,Room-106,Staff,2023-09-15
+R-1027,Ubiquiti Unifi 6,v2.1.1-legacy,Library,Room-107,Guest,2023-01-15
+R-1028,NetGear Pro 5000,v3.0.0-beta,Hostel A,Room-108,Student,2023-02-15
+R-1029,Cisco Catalyst 9000,v1.8.9,Hostel B,Room-109,Faculty,2023-03-15
+R-1030,TP-Link Archer AX6000,v1.0.4,Admin Building,Room-110,Staff,2023-04-15
+R-1031,Ubiquiti Unifi 6,v2.1.0,Science Block,Room-111,Guest,2023-05-15
+R-1032,NetGear Pro 5000,v2.1.1-legacy,Engineering Wing,Room-112,Student,2023-06-15
+R-1033,Cisco Catalyst 9000,v3.0.0-beta,Library,Room-113,Faculty,2023-07-15
+R-1034,TP-Link Archer AX6000,v1.8.9,Hostel A,Room-114,Staff,2023-08-15
+R-1035,Ubiquiti Unifi 6,v1.0.4,Hostel B,Room-115,Guest,2023-09-15
+R-1036,NetGear Pro 5000,v2.1.0,Admin Building,Room-116,Student,2023-01-15
+R-1037,Cisco Catalyst 9000,v2.1.1-legacy,Science Block,Room-117,Faculty,2023-02-15
+R-1038,TP-Link Archer AX6000,v3.0.0-beta,Engineering Wing,Room-118,Staff,2023-03-15
+R-1039,Ubiquiti Unifi 6,v1.8.9,Library,Room-119,Guest,2023-04-15
+R-1040,NetGear Pro 5000,v1.0.4,Hostel A,Room-100,Student,2023-05-15
+R-1041,Cisco Catalyst 9000,v2.1.0,Hostel B,Room-101,Faculty,2023-06-15
+R-1042,TP-Link Archer AX6000,v2.1.1-legacy,Admin Building,Room-102,Staff,2023-07-15
+R-1043,Ubiquiti Unifi 6,v3.0.0-beta,Science Block,Room-103,Guest,2023-08-15
+R-1044,NetGear Pro 5000,v1.8.9,Engineering Wing,Room-104,Student,2023-09-15
+R-1045,Cisco Catalyst 9000,v1.0.4,Library,Room-105,Faculty,2023-01-15
+R-1046,TP-Link Archer AX6000,v2.1.0,Hostel A,Room-106,Staff,2023-02-15
+R-1047,Ubiquiti Unifi 6,v2.1.1-legacy,Hostel B,Room-107,Guest,2023-03-15
+R-1048,NetGear Pro 5000,v3.0.0-beta,Admin Building,Room-108,Student,2023-04-15
+R-1049,Cisco Catalyst 9000,v1.8.9,Science Block,Room-109,Faculty,2023-05-15
+R-1050,TP-Link Archer AX6000,v1.0.4,Engineering Wing,Room-110,Staff,2023-06-15
+R-1051,Ubiquiti Unifi 6,v2.1.0,Library,Room-111,Guest,2023-07-15
+R-1052,NetGear Pro 5000,v2.1.1-legacy,Hostel A,Room-112,Student,2023-08-15
+R-1053,Cisco Catalyst 9000,v3.0.0-beta,Hostel B,Room-113,Faculty,2023-09-15
+R-1054,TP-Link Archer AX6000,v1.8.9,Admin Building,Room-114,Staff,2023-01-15
+R-1055,Ubiquiti Unifi 6,v1.0.4,Science Block,Room-115,Guest,2023-02-15
+R-1056,NetGear Pro 5000,v2.1.0,Engineering Wing,Room-116,Student,2023-03-15
+R-1057,Cisco Catalyst 9000,v2.1.1-legacy,Library,Room-117,Faculty,2023-04-15
+R-1058,TP-Link Archer AX6000,v3.0.0-beta,Hostel A,Room-118,Staff,2023-05-15
+R-1059,Ubiquiti Unifi 6,v1.8.9,Hostel B,Room-119,Guest,2023-06-15
+R-1060,NetGear Pro 5000,v1.0.4,Admin Building,Room-100,Student,2023-07-15
