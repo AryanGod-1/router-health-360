@@ -1,0 +1,662 @@
+[
+  {
+    "router_id": "R-1042",
+    "health_score": 3.11,
+    "key_stats": {
+      "avg_speed_mbps": 11.7,
+      "latency_ms": 131.25,
+      "packet_loss_pct": 3.74,
+      "disconnects": 4.25,
+      "signal_dbm": -73.25
+    }
+  },
+  {
+    "router_id": "R-1010",
+    "health_score": 3.56,
+    "key_stats": {
+      "avg_speed_mbps": 12.34,
+      "latency_ms": 135.38,
+      "packet_loss_pct": 3.56,
+      "disconnects": 4.21,
+      "signal_dbm": -73.62
+    }
+  },
+  {
+    "router_id": "R-1034",
+    "health_score": 3.81,
+    "key_stats": {
+      "avg_speed_mbps": 11.58,
+      "latency_ms": 130.67,
+      "packet_loss_pct": 3.96,
+      "disconnects": 3.75,
+      "signal_dbm": -73.25
+    }
+  },
+  {
+    "router_id": "R-1050",
+    "health_score": 4.82,
+    "key_stats": {
+      "avg_speed_mbps": 11.84,
+      "latency_ms": 126.54,
+      "packet_loss_pct": 3.61,
+      "disconnects": 4.17,
+      "signal_dbm": -74.42
+    }
+  },
+  {
+    "router_id": "R-1058",
+    "health_score": 6.31,
+    "key_stats": {
+      "avg_speed_mbps": 10.87,
+      "latency_ms": 126.5,
+      "packet_loss_pct": 3.43,
+      "disconnects": 3.92,
+      "signal_dbm": -74.08
+    }
+  },
+  {
+    "router_id": "R-1002",
+    "health_score": 6.57,
+    "key_stats": {
+      "avg_speed_mbps": 11.67,
+      "latency_ms": 127.71,
+      "packet_loss_pct": 3.39,
+      "disconnects": 4.12,
+      "signal_dbm": -72.58
+    }
+  },
+  {
+    "router_id": "R-1026",
+    "health_score": 7.22,
+    "key_stats": {
+      "avg_speed_mbps": 11.47,
+      "latency_ms": 134.29,
+      "packet_loss_pct": 3.3,
+      "disconnects": 3.62,
+      "signal_dbm": -72.83
+    }
+  },
+  {
+    "router_id": "R-1018",
+    "health_score": 8.64,
+    "key_stats": {
+      "avg_speed_mbps": 11.03,
+      "latency_ms": 120.71,
+      "packet_loss_pct": 3.38,
+      "disconnects": 3.75,
+      "signal_dbm": -74.0
+    }
+  },
+  {
+    "router_id": "R-1054",
+    "health_score": 86.9,
+    "key_stats": {
+      "avg_speed_mbps": 44.92,
+      "latency_ms": 27.83,
+      "packet_loss_pct": 0.52,
+      "disconnects": 0.5,
+      "signal_dbm": -51.46
+    }
+  },
+  {
+    "router_id": "R-1007",
+    "health_score": 88.11,
+    "key_stats": {
+      "avg_speed_mbps": 48.38,
+      "latency_ms": 29.62,
+      "packet_loss_pct": 0.51,
+      "disconnects": 0.58,
+      "signal_dbm": -52.08
+    }
+  },
+  {
+    "router_id": "R-1003",
+    "health_score": 88.98,
+    "key_stats": {
+      "avg_speed_mbps": 50.26,
+      "latency_ms": 29.88,
+      "packet_loss_pct": 0.56,
+      "disconnects": 0.67,
+      "signal_dbm": -51.04
+    }
+  },
+  {
+    "router_id": "R-1037",
+    "health_score": 89.11,
+    "key_stats": {
+      "avg_speed_mbps": 49.32,
+      "latency_ms": 33.04,
+      "packet_loss_pct": 0.45,
+      "disconnects": 0.46,
+      "signal_dbm": -51.04
+    }
+  },
+  {
+    "router_id": "R-1051",
+    "health_score": 89.17,
+    "key_stats": {
+      "avg_speed_mbps": 48.74,
+      "latency_ms": 26.42,
+      "packet_loss_pct": 0.48,
+      "disconnects": 0.83,
+      "signal_dbm": -49.83
+    }
+  },
+  {
+    "router_id": "R-1008",
+    "health_score": 89.45,
+    "key_stats": {
+      "avg_speed_mbps": 50.89,
+      "latency_ms": 30.83,
+      "packet_loss_pct": 0.58,
+      "disconnects": 0.5,
+      "signal_dbm": -51.62
+    }
+  },
+  {
+    "router_id": "R-1030",
+    "health_score": 89.91,
+    "key_stats": {
+      "avg_speed_mbps": 49.03,
+      "latency_ms": 27.17,
+      "packet_loss_pct": 0.5,
+      "disconnects": 0.5,
+      "signal_dbm": -50.88
+    }
+  },
+  {
+    "router_id": "R-1031",
+    "health_score": 90.17,
+    "key_stats": {
+      "avg_speed_mbps": 52.27,
+      "latency_ms": 30.58,
+      "packet_loss_pct": 0.5,
+      "disconnects": 0.54,
+      "signal_dbm": -52.88
+    }
+  },
+  {
+    "router_id": "R-1004",
+    "health_score": 90.22,
+    "key_stats": {
+      "avg_speed_mbps": 50.32,
+      "latency_ms": 29.25,
+      "packet_loss_pct": 0.54,
+      "disconnects": 0.58,
+      "signal_dbm": -49.46
+    }
+  },
+  {
+    "router_id": "R-1029",
+    "health_score": 90.6,
+    "key_stats": {
+      "avg_speed_mbps": 52.4,
+      "latency_ms": 31.04,
+      "packet_loss_pct": 0.5,
+      "disconnects": 0.38,
+      "signal_dbm": -53.21
+    }
+  },
+  {
+    "router_id": "R-1045",
+    "health_score": 90.64,
+    "key_stats": {
+      "avg_speed_mbps": 50.01,
+      "latency_ms": 26.83,
+      "packet_loss_pct": 0.53,
+      "disconnects": 0.54,
+      "signal_dbm": -49.75
+    }
+  },
+  {
+    "router_id": "R-1027",
+    "health_score": 90.73,
+    "key_stats": {
+      "avg_speed_mbps": 50.23,
+      "latency_ms": 25.92,
+      "packet_loss_pct": 0.54,
+      "disconnects": 0.5,
+      "signal_dbm": -50.75
+    }
+  },
+  {
+    "router_id": "R-1006",
+    "health_score": 90.82,
+    "key_stats": {
+      "avg_speed_mbps": 49.63,
+      "latency_ms": 26.88,
+      "packet_loss_pct": 0.49,
+      "disconnects": 0.38,
+      "signal_dbm": -50.96
+    }
+  },
+  {
+    "router_id": "R-1016",
+    "health_score": 90.82,
+    "key_stats": {
+      "avg_speed_mbps": 53.01,
+      "latency_ms": 32.5,
+      "packet_loss_pct": 0.51,
+      "disconnects": 0.5,
+      "signal_dbm": -51.46
+    }
+  },
+  {
+    "router_id": "R-1038",
+    "health_score": 91.03,
+    "key_stats": {
+      "avg_speed_mbps": 49.62,
+      "latency_ms": 27.62,
+      "packet_loss_pct": 0.47,
+      "disconnects": 0.5,
+      "signal_dbm": -48.96
+    }
+  },
+  {
+    "router_id": "R-1036",
+    "health_score": 91.14,
+    "key_stats": {
+      "avg_speed_mbps": 52.72,
+      "latency_ms": 28.08,
+      "packet_loss_pct": 0.44,
+      "disconnects": 0.75,
+      "signal_dbm": -51.29
+    }
+  },
+  {
+    "router_id": "R-1011",
+    "health_score": 91.2,
+    "key_stats": {
+      "avg_speed_mbps": 50.6,
+      "latency_ms": 29.29,
+      "packet_loss_pct": 0.49,
+      "disconnects": 0.5,
+      "signal_dbm": -48.88
+    }
+  },
+  {
+    "router_id": "R-1025",
+    "health_score": 91.24,
+    "key_stats": {
+      "avg_speed_mbps": 52.76,
+      "latency_ms": 28.33,
+      "packet_loss_pct": 0.59,
+      "disconnects": 0.5,
+      "signal_dbm": -51.25
+    }
+  },
+  {
+    "router_id": "R-1028",
+    "health_score": 91.29,
+    "key_stats": {
+      "avg_speed_mbps": 50.98,
+      "latency_ms": 28.38,
+      "packet_loss_pct": 0.55,
+      "disconnects": 0.5,
+      "signal_dbm": -48.92
+    }
+  },
+  {
+    "router_id": "R-1017",
+    "health_score": 91.29,
+    "key_stats": {
+      "avg_speed_mbps": 50.49,
+      "latency_ms": 26.75,
+      "packet_loss_pct": 0.45,
+      "disconnects": 0.38,
+      "signal_dbm": -51.62
+    }
+  },
+  {
+    "router_id": "R-1035",
+    "health_score": 91.29,
+    "key_stats": {
+      "avg_speed_mbps": 51.54,
+      "latency_ms": 25.08,
+      "packet_loss_pct": 0.63,
+      "disconnects": 0.46,
+      "signal_dbm": -50.92
+    }
+  },
+  {
+    "router_id": "R-1020",
+    "health_score": 91.42,
+    "key_stats": {
+      "avg_speed_mbps": 53.09,
+      "latency_ms": 26.75,
+      "packet_loss_pct": 0.55,
+      "disconnects": 0.62,
+      "signal_dbm": -51.5
+    }
+  },
+  {
+    "router_id": "R-1057",
+    "health_score": 91.48,
+    "key_stats": {
+      "avg_speed_mbps": 49.93,
+      "latency_ms": 24.79,
+      "packet_loss_pct": 0.45,
+      "disconnects": 0.46,
+      "signal_dbm": -50.67
+    }
+  },
+  {
+    "router_id": "R-1012",
+    "health_score": 91.49,
+    "key_stats": {
+      "avg_speed_mbps": 53.81,
+      "latency_ms": 30.38,
+      "packet_loss_pct": 0.56,
+      "disconnects": 0.42,
+      "signal_dbm": -52.25
+    }
+  },
+  {
+    "router_id": "R-1013",
+    "health_score": 91.9,
+    "key_stats": {
+      "avg_speed_mbps": 54.62,
+      "latency_ms": 31.96,
+      "packet_loss_pct": 0.41,
+      "disconnects": 0.38,
+      "signal_dbm": -54.12
+    }
+  },
+  {
+    "router_id": "R-1014",
+    "health_score": 91.94,
+    "key_stats": {
+      "avg_speed_mbps": 51.67,
+      "latency_ms": 27.38,
+      "packet_loss_pct": 0.47,
+      "disconnects": 0.54,
+      "signal_dbm": -49.62
+    }
+  },
+  {
+    "router_id": "R-1046",
+    "health_score": 92.42,
+    "key_stats": {
+      "avg_speed_mbps": 54.32,
+      "latency_ms": 26.88,
+      "packet_loss_pct": 0.59,
+      "disconnects": 0.62,
+      "signal_dbm": -50.29
+    }
+  },
+  {
+    "router_id": "R-1041",
+    "health_score": 92.73,
+    "key_stats": {
+      "avg_speed_mbps": 52.89,
+      "latency_ms": 25.79,
+      "packet_loss_pct": 0.6,
+      "disconnects": 0.42,
+      "signal_dbm": -49.75
+    }
+  },
+  {
+    "router_id": "R-1015",
+    "health_score": 92.75,
+    "key_stats": {
+      "avg_speed_mbps": 53.36,
+      "latency_ms": 28.79,
+      "packet_loss_pct": 0.43,
+      "disconnects": 0.5,
+      "signal_dbm": -50.25
+    }
+  },
+  {
+    "router_id": "R-1022",
+    "health_score": 92.93,
+    "key_stats": {
+      "avg_speed_mbps": 53.57,
+      "latency_ms": 27.79,
+      "packet_loss_pct": 0.49,
+      "disconnects": 0.42,
+      "signal_dbm": -50.67
+    }
+  },
+  {
+    "router_id": "R-1039",
+    "health_score": 93.07,
+    "key_stats": {
+      "avg_speed_mbps": 54.83,
+      "latency_ms": 27.5,
+      "packet_loss_pct": 0.51,
+      "disconnects": 0.42,
+      "signal_dbm": -52.21
+    }
+  },
+  {
+    "router_id": "R-1047",
+    "health_score": 93.26,
+    "key_stats": {
+      "avg_speed_mbps": 55.92,
+      "latency_ms": 31.5,
+      "packet_loss_pct": 0.46,
+      "disconnects": 0.5,
+      "signal_dbm": -50.96
+    }
+  },
+  {
+    "router_id": "R-1053",
+    "health_score": 93.27,
+    "key_stats": {
+      "avg_speed_mbps": 53.88,
+      "latency_ms": 24.92,
+      "packet_loss_pct": 0.45,
+      "disconnects": 0.5,
+      "signal_dbm": -51.79
+    }
+  },
+  {
+    "router_id": "R-1033",
+    "health_score": 93.74,
+    "key_stats": {
+      "avg_speed_mbps": 53.78,
+      "latency_ms": 29.08,
+      "packet_loss_pct": 0.44,
+      "disconnects": 0.33,
+      "signal_dbm": -49.75
+    }
+  },
+  {
+    "router_id": "R-1032",
+    "health_score": 93.82,
+    "key_stats": {
+      "avg_speed_mbps": 55.68,
+      "latency_ms": 27.12,
+      "packet_loss_pct": 0.49,
+      "disconnects": 0.5,
+      "signal_dbm": -51.25
+    }
+  },
+  {
+    "router_id": "R-1023",
+    "health_score": 93.85,
+    "key_stats": {
+      "avg_speed_mbps": 53.16,
+      "latency_ms": 27.21,
+      "packet_loss_pct": 0.5,
+      "disconnects": 0.25,
+      "signal_dbm": -49.54
+    }
+  },
+  {
+    "router_id": "R-1048",
+    "health_score": 93.99,
+    "key_stats": {
+      "avg_speed_mbps": 53.97,
+      "latency_ms": 24.17,
+      "packet_loss_pct": 0.55,
+      "disconnects": 0.46,
+      "signal_dbm": -49.46
+    }
+  },
+  {
+    "router_id": "R-1055",
+    "health_score": 94.27,
+    "key_stats": {
+      "avg_speed_mbps": 55.35,
+      "latency_ms": 25.58,
+      "packet_loss_pct": 0.5,
+      "disconnects": 0.46,
+      "signal_dbm": -50.75
+    }
+  },
+  {
+    "router_id": "R-1049",
+    "health_score": 94.4,
+    "key_stats": {
+      "avg_speed_mbps": 56.44,
+      "latency_ms": 26.58,
+      "packet_loss_pct": 0.52,
+      "disconnects": 0.5,
+      "signal_dbm": -50.83
+    }
+  },
+  {
+    "router_id": "R-1019",
+    "health_score": 94.46,
+    "key_stats": {
+      "avg_speed_mbps": 56.02,
+      "latency_ms": 28.92,
+      "packet_loss_pct": 0.47,
+      "disconnects": 0.42,
+      "signal_dbm": -50.21
+    }
+  },
+  {
+    "router_id": "R-1043",
+    "health_score": 94.46,
+    "key_stats": {
+      "avg_speed_mbps": 56.27,
+      "latency_ms": 25.88,
+      "packet_loss_pct": 0.38,
+      "disconnects": 0.46,
+      "signal_dbm": -53.21
+    }
+  },
+  {
+    "router_id": "R-1059",
+    "health_score": 94.53,
+    "key_stats": {
+      "avg_speed_mbps": 55.05,
+      "latency_ms": 26.67,
+      "packet_loss_pct": 0.56,
+      "disconnects": 0.42,
+      "signal_dbm": -48.46
+    }
+  },
+  {
+    "router_id": "R-1044",
+    "health_score": 94.62,
+    "key_stats": {
+      "avg_speed_mbps": 56.55,
+      "latency_ms": 28.58,
+      "packet_loss_pct": 0.46,
+      "disconnects": 0.62,
+      "signal_dbm": -48.88
+    }
+  },
+  {
+    "router_id": "R-1009",
+    "health_score": 94.7,
+    "key_stats": {
+      "avg_speed_mbps": 58.99,
+      "latency_ms": 26.33,
+      "packet_loss_pct": 0.57,
+      "disconnects": 0.62,
+      "signal_dbm": -52.33
+    }
+  },
+  {
+    "router_id": "R-1000",
+    "health_score": 94.81,
+    "key_stats": {
+      "avg_speed_mbps": 56.1,
+      "latency_ms": 27.08,
+      "packet_loss_pct": 0.53,
+      "disconnects": 0.33,
+      "signal_dbm": -50.5
+    }
+  },
+  {
+    "router_id": "R-1001",
+    "health_score": 95.07,
+    "key_stats": {
+      "avg_speed_mbps": 57.23,
+      "latency_ms": 26.92,
+      "packet_loss_pct": 0.48,
+      "disconnects": 0.71,
+      "signal_dbm": -48.71
+    }
+  },
+  {
+    "router_id": "R-1021",
+    "health_score": 95.18,
+    "key_stats": {
+      "avg_speed_mbps": 57.54,
+      "latency_ms": 24.04,
+      "packet_loss_pct": 0.55,
+      "disconnects": 0.54,
+      "signal_dbm": -51.12
+    }
+  },
+  {
+    "router_id": "R-1056",
+    "health_score": 95.27,
+    "key_stats": {
+      "avg_speed_mbps": 56.62,
+      "latency_ms": 27.0,
+      "packet_loss_pct": 0.41,
+      "disconnects": 0.42,
+      "signal_dbm": -51.04
+    }
+  },
+  {
+    "router_id": "R-1024",
+    "health_score": 95.39,
+    "key_stats": {
+      "avg_speed_mbps": 59.35,
+      "latency_ms": 31.88,
+      "packet_loss_pct": 0.5,
+      "disconnects": 0.58,
+      "signal_dbm": -49.17
+    }
+  },
+  {
+    "router_id": "R-1052",
+    "health_score": 95.89,
+    "key_stats": {
+      "avg_speed_mbps": 60.42,
+      "latency_ms": 25.42,
+      "packet_loss_pct": 0.47,
+      "disconnects": 0.62,
+      "signal_dbm": -53.42
+    }
+  },
+  {
+    "router_id": "R-1005",
+    "health_score": 95.9,
+    "key_stats": {
+      "avg_speed_mbps": 58.09,
+      "latency_ms": 27.96,
+      "packet_loss_pct": 0.5,
+      "disconnects": 0.42,
+      "signal_dbm": -49.83
+    }
+  },
+  {
+    "router_id": "R-1040",
+    "health_score": 95.98,
+    "key_stats": {
+      "avg_speed_mbps": 58.94,
+      "latency_ms": 27.04,
+      "packet_loss_pct": 0.42,
+      "disconnects": 0.46,
+      "signal_dbm": -52.29
+    }
+  }
+]
